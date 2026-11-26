@@ -355,9 +355,17 @@ Future improvements can include:
 
 ---
 
+a shirt brief about ai voice note
+An AI voice note is a feature that uses Artificial Intelligence to record, transcribe, summarize, and organize voice recordings. It can convert spoken words into written text, identify important points, and generate quick summaries. This makes it easier to capture ideas, manage tasks, and save time without manually typing notes.
+
+
+
+
+
+
 ## 👩‍💻 Developer
 
-**Shagun Yadav**
+**Shagun Yadav** **anya bhardwaj** **ananya kapoor** **saumya dixit**
 
 Built as an AI-powered productivity project for learning, hackathons, portfolio development and practical application of AI, Python and web technologies.
 
